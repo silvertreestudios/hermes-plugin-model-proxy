@@ -23,7 +23,7 @@ hermes model-proxy --port 8647 --timeout 90
 
 For a directory installation, copy `plugin.yaml`, `__init__.py`, and the `src/`
 tree into `<selected-Hermes-home>/plugins/model-proxy/`, install
-`aiohttp==3.14.3` in Hermes' Python environment, then explicitly run
+`aiohttp==3.14.5` in Hermes' Python environment, then explicitly run
 `hermes plugins enable model-proxy` for that profile. Copy only those project
 files, never a development environment or auth/config files. The root `__init__.py`
 loads its own source tree within Hermes's isolated plugin
